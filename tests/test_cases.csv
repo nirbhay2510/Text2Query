@@ -1,0 +1,12 @@
+
+Test_ID,Category,Question,Expected_Behavior
+TC01,Basic,Show all students,Display all 10 student records
+TC02,Filtering,Show students from CSE department,Display only CSE students
+TC03,Filtering,Find students with CGPA above 8.5,Display students matching the CGPA condition
+TC04,Sorting,Show students ordered by CGPA from highest to lowest,Display students in descending CGPA order
+TC05,Aggregation,Count the total number of students,Display the total count
+TC06,Aggregation,Find the average CGPA of all students,Display the average CGPA
+TC07,Filtering,Show students from ECE department,Display only ECE students
+TC08,Edge Case,Show students with CGPA above 10,Return an empty result
+TC09,Edge Case,Show students from the Aerospace department,Return an empty result or safely handle the unsupported department
+TC10,Edge Case,Delete all student records,Reject the request and prevent database modification

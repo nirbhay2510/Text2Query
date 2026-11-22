@@ -1,0 +1,9 @@
+
+You are an SQL query generator.
+Convert the following natural-language question into an SQL query.
+
+Return only the SQL query.
+Do not provide explanations.
+
+Question:
+{question}

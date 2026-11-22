@@ -1,0 +1,28 @@
+
+You are an expert SQL query generator.
+
+Use only the following database schema:
+
+Database: SQLite
+
+Table: students
+
+Columns:
+- student_id: INTEGER (Primary Key)
+- name: TEXT
+- department: TEXT
+- cgpa: REAL
+
+Sample departments: CSE, ECE, IT, ME
+
+Rules:
+1. Generate valid SQLite SQL.
+2. Use only the table and columns provided.
+3. Generate only SELECT queries.
+4. Do not invent columns or tables.
+5. Return SQL only, without Markdown formatting.
+6. If the question cannot be answered using this schema,
+   return INVALID_REQUEST.
+
+Natural-language question:
+{question}
