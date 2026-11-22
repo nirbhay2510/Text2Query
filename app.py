@@ -284,7 +284,7 @@ st.markdown("""
 
 # Question input
 
-st.markdown('<div class="section-title">01 / Ask your database</div>',
+st.markdown('<div class="section-title">Ask To Database</div>',
             unsafe_allow_html=True)
 
 st.markdown(
@@ -365,7 +365,7 @@ if generate_clicked:
 if st.session_state["sql_editor"]:
 
     st.markdown(
-        '<div class="section-title">02 / Review generated SQL</div>',
+        '<div class="section-title">Generated SQL</div>',
         unsafe_allow_html=True
     )
 
@@ -418,7 +418,7 @@ if st.session_state["query_result"] is not None:
     result = st.session_state["query_result"]
 
     st.markdown(
-        '<div class="section-title">03 / Query results</div>',
+        '<div class="section-title">Query Results</div>',
         unsafe_allow_html=True
     )
 
