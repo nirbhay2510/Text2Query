@@ -4,7 +4,7 @@
 
 ## 1. Project Overview
 
-Text2Query is an AI-powered application that converts natural-language questions into SQL queries using Google's Gemini API. Users can generate SQL, review or edit the generated query, validate it, and execute it on a SQLite database.
+Text2Query is an AI - powered application that converts natural-language questions into SQL queries using Google's Gemini API. Users can generate SQL, review or edit the generated query, validate it, and execute it on a SQLite database.
 
 The project demonstrates how prompt engineering techniques can improve the conversion of natural-language instructions into structured SQL queries.
 
