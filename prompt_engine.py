@@ -10,7 +10,7 @@ Columns:
 - department: TEXT
 - cgpa: REAL
 
-Sample departments: CSE, ECE, IT, ME
+Sample departments: CSE,  ECE, IT, ME
 """
 
 PROMPTS = {
